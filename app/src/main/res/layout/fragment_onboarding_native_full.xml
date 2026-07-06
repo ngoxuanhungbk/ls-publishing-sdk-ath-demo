@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.leansoft.ads.ui.custom.SafeAreaView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.leansoft.ads.view.NativeAdViewContainer
+        android:id="@+id/native_ad_view_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:ads_layout_loading="@layout/shimmer_native_full_layout"
+        app:ads_layout_error="@layout/shimmer_native_full_layout"
+        app:ads_layout_loaded="@layout/layout_native_full"
+        />
+    <ImageView
+        android:id="@+id/btn_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/mbridge_banner_close"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"
+        />
+</com.leansoft.ads.ui.custom.SafeAreaView>

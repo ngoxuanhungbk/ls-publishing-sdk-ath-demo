@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">Ontdek die krag van slim KI</string>
+    <string name="onboarding_title_2">Verander idees binne sekondes in werklikheid</string>
+    <string name="onboarding_title_3">KI wat jou verstaan en jou bystaan</string>
+
+    <string name="onboarding_desc_1">Skep inhoud, beantwoord vrae en optimaliseer take — alles in een kragtige KI-toepassing vir jou gemaak。</string>
+    <string name="onboarding_desc_2">Van skryfwerk en beelde tot data-analise — ons KI help jou om vinniger en slimmer te skep。</string>
+    <string name="onboarding_desc_3">Die app leer jou gewoontes en voorkeure en bied ’n persoonlike ervaring vir elke taak。</string>
+
+</resources>

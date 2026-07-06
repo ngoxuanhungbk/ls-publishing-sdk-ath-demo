@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">স্মার্ট AI-এর শক্তি আবিষ্কার করুন</string>
+    <string name="onboarding_title_2">কয়েক সেকেন্ডে আপনার ধারণাকে বাস্তবে রূপ দিন</string>
+    <string name="onboarding_title_3">AI যে আপনাকে বুঝে এবং আপনার সঙ্গে থাকে</string>
+
+    <string name="onboarding_desc_1">কনটেন্ট তৈরি করুন, প্রশ্নের উত্তর দিন, কাজ অপ্টিমাইজ করুন — সবকিছু এক শক্তিশালী AI অ্যাপে。</string>
+    <string name="onboarding_desc_2">লেখা, ছবি থেকে শুরু করে ডেটা বিশ্লেষণ — আমাদের AI আপনাকে দ্রুত এবং আরও স্মার্টভাবে তৈরি করতে সাহায্য করে。</string>
+    <string name="onboarding_desc_3">অ্যাপটি আপনার অভ্যাস ও পছন্দ শিখে প্রতিটি কাজের জন্য ব্যক্তিগত অভিজ্ঞতা প্রদান করে。</string>
+
+</resources>

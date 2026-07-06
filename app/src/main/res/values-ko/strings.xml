@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">스마트 AI의 강력함을 발견하세요</string>
+    <string name="onboarding_title_2">아이디어를 몇 초 만에 현실로</string>
+    <string name="onboarding_title_3">당신을 이해하고 함께하는 AI</string>
+
+    <string name="onboarding_desc_1">콘텐츠 생성, 질문 응답, 작업 최적화 — 강력한 AI 앱 하나로 모두 해결하세요。</string>
+    <string name="onboarding_desc_2">글쓰기, 이미지, 데이터 분석까지 — 우리의 AI는 더 빠르고 더 스마트한 창작을 도와줍니다。</string>
+    <string name="onboarding_desc_3">앱이 당신의 습관과 선호를 학습하여 모든 작업에 맞는 개인화된 경험을 제공합니다。</string>
+
+</resources>

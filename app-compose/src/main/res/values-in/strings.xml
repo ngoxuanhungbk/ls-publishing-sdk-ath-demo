@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">Temukan kekuatan AI yang cerdas</string>
+    <string name="onboarding_title_2">Ubah ide menjadi kenyataan dalam hitungan detik</string>
+    <string name="onboarding_title_3">AI yang memahami dan menemani Anda</string>
+
+    <string name="onboarding_desc_1">Buat konten, jawab pertanyaan, dan optimalkan pekerjaan — semuanya dalam satu aplikasi AI yang kuat。</string>
+    <string name="onboarding_desc_2">Dari menulis, gambar, hingga analisis data — AI kami membantu Anda berkarya lebih cepat dan lebih cerdas。</string>
+    <string name="onboarding_desc_3">Aplikasi mempelajari kebiasaan dan preferensi Anda, memberikan pengalaman yang dipersonalisasi untuk setiap tugas。</string>
+
+</resources>

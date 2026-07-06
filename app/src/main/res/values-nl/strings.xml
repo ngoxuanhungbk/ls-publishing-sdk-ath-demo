@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">Ontdek de kracht van slimme AI</string>
+    <string name="onboarding_title_2">Verander ideeën in enkele seconden in realiteit</string>
+    <string name="onboarding_title_3">AI die je begrijpt en met je meereist</string>
+
+    <string name="onboarding_desc_1">Maak content, beantwoord vragen en optimaliseer taken — allemaal in één krachtige AI-app speciaal voor jou。</string>
+    <string name="onboarding_desc_2">Van schrijven en afbeeldingen tot data-analyse — onze AI helpt je sneller en slimmer te creëren。</string>
+    <string name="onboarding_desc_3">De app leert je gewoontes en voorkeuren, en biedt een gepersonaliseerde ervaring voor elke taak。</string>
+
+</resources>

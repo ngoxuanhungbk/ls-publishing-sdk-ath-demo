@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">Descubra o poder da IA inteligente</string>
+    <string name="onboarding_title_2">Transforme ideias em realidade em segundos</string>
+    <string name="onboarding_title_3">IA que entende você e acompanha seu ritmo</string>
+
+    <string name="onboarding_desc_1">Crie conteúdo, responda perguntas e otimize tarefas — tudo em um poderoso app de IA feito para você。</string>
+    <string name="onboarding_desc_2">De textos e imagens à análise de dados — nossa IA ajuda você a criar com mais rapidez e inteligência。</string>
+    <string name="onboarding_desc_3">O app aprende seus hábitos e preferências, oferecendo uma experiência personalizada para cada tarefa。</string>
+
+</resources>

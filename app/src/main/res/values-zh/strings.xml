@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">探索智能 AI 的强大能力</string>
+    <string name="onboarding_title_2">将想法在数秒内变为现实</string>
+    <string name="onboarding_title_3">懂你的 AI，与你一路相伴</string>
+
+    <string name="onboarding_desc_1">创作内容、回答问题、优化工作——一款为你打造的强大 AI 应用。</string>
+    <string name="onboarding_desc_2">从写作、图像到数据分析 —— 我们的 AI 帮助你更快、更聪明地创作。</string>
+    <string name="onboarding_desc_3">应用会学习你的习惯和偏好，为你的每项任务提供个性化体验。</string>
+
+</resources>

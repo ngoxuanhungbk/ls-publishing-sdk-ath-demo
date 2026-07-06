@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "508468419023",
+    "project_id": "leansoft-publishing-sdk",
+    "storage_bucket": "leansoft-publishing-sdk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508468419023:android:199918676c187fefc2daba",
+        "android_client_info": {
+          "package_name": "com.leansoft.leansoftpublishingsdk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9Y3mtrW2-3HGWb6Uw6yQX8ZeY5I193wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508468419023:android:84cf0547b2a0adc9c2daba",
+        "android_client_info": {
+          "package_name": "com.photovideomaker.photo.music.songs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9Y3mtrW2-3HGWb6Uw6yQX8ZeY5I193wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

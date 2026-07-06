@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Leansoft Publishing SDK</string>
+    <string name="onboarding_title_1">Khám phá sức mạnh của AI thông minh</string>
+    <string name="onboarding_title_2">Biến ý tưởng thành hiện thực chỉ trong vài giây</string>
+    <string name="onboarding_title_3">AI hiểu bạn, đồng hành cùng bạn</string>
+    <string name="onboarding_desc_1">Tạo nội dung, trả lời câu hỏi, tối ưu công việc… tất cả trong một ứng dụng AI mạnh mẽ dành riêng cho bạn.</string>
+    <string name="onboarding_desc_2">Từ viết lách, hình ảnh, đến phân tích dữ liệu — AI của chúng tôi giúp bạn sáng tạo nhanh hơn, thông minh hơn.</string>
+    <string name="onboarding_desc_3">Ứng dụng học thói quen và sở thích, mang đến trải nghiệm cá nhân hoá cho từng nhiệm vụ bạn cần.</string>
+</resources>

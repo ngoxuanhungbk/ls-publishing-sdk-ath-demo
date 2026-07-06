@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">اكتشف قوة الذكاء الاصطناعي الذكي</string>
+    <string name="onboarding_title_2">حوّل أفكارك إلى واقع خلال ثوانٍ</string>
+    <string name="onboarding_title_3">ذكاء اصطناعي يفهمك ويرافقك</string>
+
+    <string name="onboarding_desc_1">أنشئ المحتوى، أجب عن الأسئلة، وحسّن مهامك — كل ذلك في تطبيق ذكاء اصطناعي قوي مُخصص لك。</string>
+    <string name="onboarding_desc_2">من الكتابة والصور إلى تحليل البيانات — يساعدك ذكاؤنا الاصطناعي على الإبداع بسرعة وذكاء أكبر。</string>
+    <string name="onboarding_desc_3">يتعلم التطبيق عاداتك وتفضيلاتك، ليقدم لك تجربة شخصية لكل مهمة تحتاجها。</string>
+
+</resources>

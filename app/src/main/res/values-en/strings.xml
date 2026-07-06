@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_title_1">Discover the power of smart AI</string>
+    <string name="onboarding_title_2">Turn ideas into reality in seconds</string>
+    <string name="onboarding_title_3">AI that understands you and accompanies you</string>
+
+    <string name="onboarding_desc_1">Create content, answer questions, and optimize tasks—all in one powerful AI app made for you.</string>
+    <string name="onboarding_desc_2">From writing, images, to data analysis — our AI helps you create faster and smarter.</string>
+    <string name="onboarding_desc_3">The app learns your habits and preferences, offering a personalized experience for every task you need.</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.leansoft.ads.view.NativeAdViewContainer
+        android:id="@+id/native_ad_view_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:ads_layout_loading="@layout/shimmer_native_medium_layout"
+        app:ads_layout_loaded="@layout/layout_native_medium"
+        />
+</FrameLayout>
